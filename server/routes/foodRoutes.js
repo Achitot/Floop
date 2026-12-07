@@ -1,0 +1,11 @@
+import { Router } from 'express';
+import { listFood, getFood, listMyFood, createFood, deleteFood, updateFood } from '../controllers/foodController.js';
+import { requireAuth } from '../middleware/requireAuth.js';
+const router = Router();
+router.get('/', listFood);
+router.get('/mine', requireAuth, listMyFood);
+router.get('/:id', getFood);
+router.post('/', requireAuth, createFood);
+router.put('/:id', requireAuth, updateFood);
+router.delete('/:id', requireAuth, deleteFood);
+export default router;

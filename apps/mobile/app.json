@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Floop",
+    "slug": "floop",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#f8f9f5" },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
